@@ -3,7 +3,7 @@
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const en = root.lang.startsWith('en');
   const header = document.querySelector('.site-header');
-  const heroImg = document.querySelector('.hero-image-frame img, .gallery-hero-visual img');
+  const heroImg = document.querySelector('.hero-image-frame, .gallery-hero-visual img');
   const onScroll = () => {
     header?.classList.toggle('scrolled', scrollY > 20);
     if (!still && heroImg) heroImg.style.setProperty('--py', `${Math.min(scrollY * .05, 14)}px`);
